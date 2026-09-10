@@ -1,0 +1,56 @@
+<h2 align="center">Welcome to The Vault</h2>
+<p align="center"> This is a WIKI Pages site </p>
+
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+
+<h1 align=><h1 align="center">The BlackVault Public Network<h4 align="center"><img width="280" height="280" alt="resized Image Sep 4, 2026, 07_16_17 PM" src="https://github.com/user-attachments/assets/c175b2bf-4ca4-4ddc-ac93-7f84489cce80" /> 
+
+<h0 align=><h0 align="center"> |  Vault AI Copilot  |  Workspace Extension |</h>
+</h1> <p align="center">| "*CLICK HERE*":https://github.com/blackvault-opps/Vault-AI-Extension-Public-Deployment-Repo/blob/main/README.md |</h>
+
+<h2 align=><h2 align="center"> **Not** **Your** **Average** **Chatbot** </h2> <p align="center">
+
+<h3 align=><h3 align="center">_Powered_ _By_ _Intelligent_ _Operations_ </h3> <p align="center">
+
+</h1> <p align="center">*Vault-AI-(iOE): Intelligent Operating Systems </h1> 
+
+
+<h3 align=><h3 align="center">_Project Identity_ </h1>
+<h3 align=><h3 align="center">_Product Name_: Vault Ai </h1>
+<h3 align=><h3 align="center">_Descriptor_: BlackVault Workspace Copilot </h1>
+<h3 align=><h3 align="center">_Primary Role_: Owner workspace assistant </h>
+
+<h3 align=><h3 align="center">_Ecosystem Alignment_: BlackVault Public Network → SafeVault → Vault Coin (VLT) </h1>
+
+
+
+</h1> <p align="center">_BlackVault_ _Rewards Network_ _and_ _It's_ _Affiliate Division_ </h1> 
+</h1> <p align="center">_Inspired_ _By_ _Intelligent Design_ </h1>
+
+--------------------------------------------------------------------------------------------------------------------------------------
+</h1> <p align="center"> *_BLACKVAULT WORKSPACE COPILOT_* </h1>
+
+</h1> <p align="center">| Identity  | functionality  |  Owner-controlled  | Current-development | </h1>
+</h1> <p align="center">| Overview  |  Capabilities  |   Architecture"    |       Roadmap       | </h1>
+</h1> <p align="center">| SafeVault |   Workspace    |      FUNTOKEN      |      Affiliates     | </h1>
+</h1> <p align="center">| Networks  |   Rewards      |     Resolutions    |</h1> <p align="center">
+
+
+</h1> <p align="center"><img width="295" height="295" alt="ChatGPT Image Aug 20, 2026, 06_48_38 AM" src="https://github.com/user-attachments/assets/e2934348-744b-4c3b-87ce-19496e0b75c2" />
+
+
+<p align="center">Copyright 2026 BlackVault. All rights reserved.</p>
+
+<p align="center">Maintenance and Contributions.</p>
+
+This repository is manually maintained by the owner. All implementation and publication changes are performed through owner-controlled workflows.
+
+External tools must not modify files, commit, push, pull, merge, trigger workflows or deploy without explicit written authorization for the specific task. Connector availability does not grant permission to act.
+
+Documentation must remain concise, visually descriptive and relevant to Vault Ai. Describe completed, in-progress and planned work accurately, using consistent product names and scoped filenames.
+
+License
+
+BlackVault Copyright 2026. All rights reserved.
